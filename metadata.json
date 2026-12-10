@@ -1,0 +1,8 @@
+{
+  "name": "E. Mukabane & Associates Advocates",
+  "description": "Official website and interactive legal fee estimator for E. Mukabane & Associates Advocates — Sports, Entertainment, IP, and Commercial Law Counsel in Nairobi, Kenya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-oxford-midnight: #0B192C;
+  --color-burnished-gold: #B58933;
+  --color-secondary: #7c5800;
+  --color-secondary-fixed: #ffdea8;
+  --color-champagne-light: #F3EAD8;
+  --color-canvas-warm-ivory: #FDFCF7;
+  --color-surface-cream: #F6F4EB;
+  --color-surface-container: #efeee9;
+  --color-tertiary-container: #111c2d;
+  --color-charcoal-ink: #1E293B;
+  --color-slate-muted: #64748B;
+  --color-border-hairline: #E2DCB8;
+  --color-on-primary: #ffffff;
+
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #FDFCF7;
+    color: #1E293B;
+    font-family: var(--font-sans);
+  }
+}
+
+.custom-shadow-soft {
+  box-shadow: 0 1px 3px rgba(11, 25, 44, 0.04), 0 1px 2px rgba(181, 137, 51, 0.03);
+}
+
+.custom-shadow-float {
+  box-shadow: 0 12px 28px -6px rgba(11, 25, 44, 0.08), 0 4px 12px rgba(181, 137, 51, 0.06);
+}
